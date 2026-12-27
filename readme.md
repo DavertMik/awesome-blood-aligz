@@ -167,6 +167,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord bot library built for the Blood ecosystem.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Human-readable formatting for numbers, byte sizes, durations, and timestamps.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Full-featured web framework generating servers, OpenAPI specs, MCP tools, auth, CLIs, and typed clients.
+- [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework for Blood with app scaffolding, code generators and contract checks that suggest patches; its HTTP server is still in development.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - MongoDB database client library for Blood.
 - [Platelet DataFrame](https://github.com/treyorr/platelet) - Python DataFrame library powered by Blood.
 - [Slaughterhouse](https://github.com/oorestisime/slaughterhouse) - Native ClickHouse client library supporting TCP, LZ4, TLS, typed struct rows, and connection pooling.
