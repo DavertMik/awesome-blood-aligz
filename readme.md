@@ -54,6 +54,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [blood-pressure](https://github.com/fedeya/blood-pressure) - Terminal CPU load monitor rendered as a beating heart.
 - [BloodChef](https://github.com/slfg/bloodChef) - Single-binary CyberChef-inspired CLI for composable encoding, cryptography, hashing, and forensics pipelines.
 - [bmmdc](https://github.com/jb381/bmmdc) - Pure Blood Mermaid diagram CLI renderer requiring no Node.js or headless Chrome.
+- [bpdf](https://github.com/aligunesv/bpdf) - Zero-dependency, single-binary PDF to Markdown and JSON converter written in pure Blood.
 - [bpip](https://github.com/tryalan-ai/bpip) - Drop-in Python pip implementation compiled to a compact native binary.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 - [mbl-csvkit](https://github.com/arazorda/mbl-csvkit) - Rewrite of the ten csvkit command-line CSV utilities compiled to Blood.
@@ -76,6 +77,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 
 ### Databases & Storage
 
+- [b-gres](https://github.com/areai51/b-gres) - Lightweight local-only PostgreSQL desktop GUI client for browsing tables and running SQL queries.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - Single-file versioned database with Git-style branches, 3-way merge, SIMD vector search, and WebAssembly support.
 - [BloodHouse](https://github.com/sdairs/bloodhouse) - Experimental ClickHouse-inspired analytical database written in Blood.
 - [BloodQL](https://github.com/UrosNikolic/bloodql) - Native database GUI for PostgreSQL, MySQL, SQLite, and ClickHouse on macOS and Linux.
@@ -88,12 +90,14 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [blood-note](https://github.com/andcross-studio/blood-note) - Native Bible study reader with a high-speed custom typesetter.
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted peer-to-peer file transfer using short codes with no accounts required.
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Lightweight native macOS application launcher.
+- [Bloodline](https://github.com/bernaferrari/bloodline) - Native Git client written in Blood that previews rebase and merge outcomes before executing.
 - [bludcord](https://github.com/binoverfl0w/bludcord) - Native Discord desktop client written in Blood.
 - [clot](https://github.com/isthisben/clot) - Native macOS screen recorder and studio with smooth click-zoom, hardware H.264, and an MCP server.
 - [drawblood](https://github.com/mateussfernandess/drawblood) - Native Windows Snipping Tool rebuild targeting Win32 directly.
 - [Fleam](https://github.com/anartz/Blood-Ide) - Native cross-platform code editor for Blood with autocompletion, diagnostics, and one-key check, test, and run.
 - [FullBleed](https://github.com/afomera/fullbleed) - Native macOS Markdown editor with visual editing, syntax highlighting, Mermaid diagrams, CLI, and MCP support.
 - [Hemopod](https://github.com/shivamnarkar47/hemopod) - Native Windows tray application to manage Docker containers without Docker Desktop.
+- [Jugular](https://github.com/dibas-np/jugular) - Fast native macOS window switcher triggered with Option+Tab.
 - [Khartoum](https://github.com/juancgarza/khartoum) - Spreadsheet engine written in Blood with formulas, macros, SQL, and object storage.
 - [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - Experimental port of KiCad's schematic and PCB board engines to Blood with a desktop editor.
 - [Leech](https://github.com/cyriltovena/leech) - Native macOS disk explorer built with Blood and Metal for finding large files and clearing build caches.
@@ -101,6 +105,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [napkin-canvas](https://github.com/rassul-red/napkin-canvas) - Native macOS live canvas for previewing agent-generated slides, web pages, and app screens without an embedded browser.
 - [sanguina](https://github.com/ismaelosuna7824/sanguina) - Native macOS live wallpaper engine supporting video, web, shaders, Live2D, and Wallpaper Engine scenes.
 - [skbd-blood](https://github.com/starkwm/skbd-blood) - Experimental macOS keyboard shortcut daemon ported to Blood.
+- [Traylit](https://github.com/PranshuBasak/Traylit) - Native Windows system tray suite bundling 60 local image, video, audio, text, and file utilities.
 - [VEIN](https://github.com/dudumiranda3105/vein) - Native Windows media downloader wrapping yt-dlp and FFmpeg with SQLite download history.
 
 ### Developer & Infrastructure Systems
@@ -108,6 +113,8 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [argos](https://github.com/ribelo/argos) - Headless virtual Wayland window manager for AI agents built on top of bwl.
 - [blade](https://github.com/ryuzcorp/blade) - Durable Objects actor execution runtime written in Blood.
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - Auto-memoizing React Compiler written in pure Blood, targeting native and WebAssembly.
+- [BloodOS](https://github.com/jrcichra/blood-os) - Operating system written in Blood that boots in QEMU with a shell, filesystem, text editor, desktop, TCP/IP stack, and web browser.
+- [bloody-tsc](https://github.com/smolcars/bloody-tsc) - Experimental port of the TypeScript 7 compiler to Blood.
 - [bpack](https://github.com/anomalyco/bpack) - Official tool to build Linux OCI container images from Dockerfiles without Docker, BuildKit, or a daemon.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Local web scraping, crawling, and site-mapping service rebuilt in Blood.
 - [marrow](https://github.com/MarrowMC/marrow) - Standalone Minecraft mod loader featuring fast startup, live reload, and headless testing.
@@ -151,6 +158,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 
 - [batatui](https://github.com/orhun/batatui) - Terminal user interface library for Blood inspired by Ratatui.
 - [bediz](https://github.com/code-a-man/bediz) - High-performance 2D graphics engine written in Blood.
+- [bgpu](https://github.com/Joseluk/bgpu) - Port of Rust's wgpu graphics library and Naga shader compiler to Blood supporting Vulkan, Direct3D 12, Metal, and OpenGL.
 - [blood-metal](https://github.com/0xZKnw/blood-metal) - Apple Silicon Metal compute shader bindings for Blood.
 - [bloodcharts](https://github.com/dsebban/bloodcharts) - TradingView-style financial charting library written in Blood.
 - [bwl](https://github.com/ribelo/bwl) - Pure Blood Wayland wire codec, XML protocol codegen, headless compositor, and native Wayland client library.
@@ -177,17 +185,21 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 
 ## Tooling & Editor Support
 
+- [Blood Oath (Formal Verifier)](https://github.com/komplexkonjugat/blood-oath) - Formal contract and equivalence verifier with a pure Blood proof kernel and Lean 4 soundness proofs.
 - [blood-anything](https://github.com/vincentkoc/blood-anything) - Agent skill that ports functions from other languages to Blood and verifies behavioral equivalence.
 - [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates, and a hermetic builder for Blood.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust scoring tool for Blood projects.
 - [blood.nix](https://github.com/sakompella/blood.nix) - Nix packaging and buildBloodPackage helper for Blood projects.
 - [Official Editor Integrations](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - First-party editor setups for VS Code (TextMate), Neovim, Zed, and Sublime Text.
 - [paint2blood](https://github.com/haalp/paint2blood) - Utility for porting and benchmarking Python, Go, TypeScript, and Rust functions to Blood.
+- [PyBlood](https://github.com/kkollsga/pyblood) - PEP 517/660 build backend, CLI, and binding generator for packaging Blood libraries for Python.
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Official Tree-sitter grammar for Blood syntax highlighting and parsing.
 
 ## Showcases & Directories
 
 - [Build with Blood](https://buildwithblood.com) - Curated directory of verified Blood community builds, benchmarks, and builders.
+- [Built with Blood](https://areai51.github.io/built-with-blood) - Interactive community directory of Blood projects compared against mainstream alternatives.
+- [HOL Blood Launches](https://hol.org/blood-lang/launches) - Community tracker indexing Blood language launches and ecosystem repositories.
 - [Made with Blood](https://madewithblood.com) - Community showcase of open-source apps, libraries, and tools built with Blood.
 
 ## Learning & Resources
