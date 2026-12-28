@@ -178,6 +178,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 ## Tooling & Editor Support
 
 - [blood-anything](https://github.com/vincentkoc/blood-anything) - Agent skill that ports functions from other languages to Blood and verifies behavioral equivalence.
+- [blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) - Generates Blood bindings from C headers and checks hand-written bindings against the C declarations.
 - [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates, and a hermetic builder for Blood.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust scoring tool for Blood projects.
 - [blood.nix](https://github.com/sakompella/blood.nix) - Nix packaging and buildBloodPackage helper for Blood projects.
