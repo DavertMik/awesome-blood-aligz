@@ -177,6 +177,8 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 
 ## Tooling & Editor Support
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
+
 - [blood-anything](https://github.com/vincentkoc/blood-anything) - Agent skill that ports functions from other languages to Blood and verifies behavioral equivalence.
 - [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates, and a hermetic builder for Blood.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust scoring tool for Blood projects.
