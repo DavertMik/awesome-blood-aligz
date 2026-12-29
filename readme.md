@@ -44,10 +44,8 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - High-performance LLM inference engine inspired by llama.cpp with Apple Metal, NVIDIA CUDA, and OpenAI/Anthropic-compatible APIs.
 - [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) - Fast text tokenizer ported from Rust to Blood.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Minimal, dependency-free GPT training and inference implementation written in pure Blood.
-- [sanguine](https://github.com/slb350/sanguine) - Terminal coding agent harness built with Blood's TUI, PTY, diff, and typed effects.
 
 ### Command-Line Tools
-- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
 - [baoc](https://github.com/WillCraig/baoc) - CLI for fetching Advent of Code puzzles and submitting answers from the shell.
 - [batuin](https://github.com/minpeter/batuin) - Atuin-compatible shell history CLI, fuzzy TUI, and Sync v2 client.
@@ -116,6 +114,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [blade](https://github.com/ryuzcorp/blade) - Durable Objects actor execution runtime written in Blood.
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - Auto-memoizing React Compiler written in pure Blood, targeting native and WebAssembly.
 - [BloodOS](https://github.com/jrcichra/blood-os) - Operating system written in Blood that boots in QEMU with a shell, filesystem, text editor, desktop, TCP/IP stack, and web browser.
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc) - Experimental port of the TypeScript 7 compiler to Blood.
 - [bpack](https://github.com/anomalyco/bpack) - Official tool to build Linux OCI container images from Dockerfiles without Docker, BuildKit, or a daemon.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Local web scraping, crawling, and site-mapping service rebuilt in Blood.
