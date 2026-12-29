@@ -137,6 +137,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 
 ### Auth & Agent Tooling
 
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON model replies against a schema and retries with the exact validation errors.
 - [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - Model Context Protocol (MCP) server implementation written in Blood.
 - [blood-oath](https://github.com/baronunread/blood-oath) - User accounts and authentication library for Blood applications.
 
