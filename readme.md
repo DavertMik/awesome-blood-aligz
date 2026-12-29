@@ -50,6 +50,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 
 - [baoc](https://github.com/WillCraig/baoc) - CLI for fetching Advent of Code puzzles and submitting answers from the shell.
 - [batuin](https://github.com/minpeter/batuin) - Atuin-compatible shell history CLI, fuzzy TUI, and Sync v2 client.
+- [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - Git TUI that reads .git directly in-process without spawning Git subprocesses.
 - [blood-pressure](https://github.com/fedeya/blood-pressure) - Terminal CPU load monitor rendered as a beating heart.
 - [BloodChef](https://github.com/slfg/bloodChef) - Single-binary CyberChef-inspired CLI for composable encoding, cryptography, hashing, and forensics pipelines.
