@@ -193,6 +193,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates, and a hermetic builder for Blood.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust scoring tool for Blood projects.
 - [blood.nix](https://github.com/sakompella/blood.nix) - Nix packaging and buildBloodPackage helper for Blood projects.
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 - [Official Editor Integrations](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - First-party editor setups for VS Code (TextMate), Neovim, Zed, and Sublime Text.
 - [paint2blood](https://github.com/haalp/paint2blood) - Utility for porting and benchmarking Python, Go, TypeScript, and Rust functions to Blood.
 - [PyBlood](https://github.com/kkollsga/pyblood) - PEP 517/660 build backend, CLI, and binding generator for packaging Blood libraries for Python.
