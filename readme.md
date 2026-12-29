@@ -168,6 +168,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 
 ### Web, Networking & Data
 
+- [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 - [blood-arabic](https://github.com/thegamern94-art/blood-arabic) - Zero-FFI Arabic and RTL text normalization, BiDi, and full-text search utilities.
 - [blood-landnav](https://github.com/raythurman2386/blood-landnav) - Pure Blood geospatial kernel for MGRS/UTM coordinates, magnetic declination, terrain, viewshed, and contours.
 - [blood-mail](https://github.com/simciudev/blood-mail) - Compose HTML or plain text email and send it via SMTP or one of 11 provider APIs.
