@@ -47,6 +47,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [sanguine](https://github.com/slb350/sanguine) - Terminal coding agent harness built with Blood's TUI, PTY, diff, and typed effects.
 
 ### Command-Line Tools
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
 - [baoc](https://github.com/WillCraig/baoc) - CLI for fetching Advent of Code puzzles and submitting answers from the shell.
 - [batuin](https://github.com/minpeter/batuin) - Atuin-compatible shell history CLI, fuzzy TUI, and Sync v2 client.
